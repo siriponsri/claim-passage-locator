@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the FiNE-Patents benchmark."
+title: "Selecting Examiner-Cited Patent Passages: A Confirmatory Test of Language-Model Annotations and an Exploratory Lexical Reference"
+type: software
+authors:
+  - family-names: "Srihangpiboon"
+    given-names: "Siripon"
+    affiliation: "School of Information Technology, King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand"
+# TODO: add the co-author(s) before publication, with family-names, given-names and affiliation.
+version: "1.0.0"
+license: Apache-2.0
+# TODO: add the repository URL and archive DOI once assigned.
+keywords:
+  - patent retrieval
+  - passage retrieval
+  - evidence selection
+  - FiNE-Patents
